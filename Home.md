@@ -10,7 +10,7 @@ This wiki page is for documentation related to the "SnailsCurlUp" project.
 | Gordon Gu       | ?????    | GordonGu1900    |
 | Lawrence Chen   | ?????    | lawrence080     |
 | Maher ???       | ?????    | MAl-l3R         |
-| Richard He      | ?????    | JKHellNo        |
+| Richard He      | rhe4    | JKHellNo        |
 | Zachary Gellner | zgellner | Zgell           |
 
 # Project Description
