@@ -41,7 +41,7 @@ QRGalleryItem|
 ### SearchBar
 | Responsibilities |
 |------------------|
-| ??? |
+| Holds a user-entered query for searching for usernames |
 
 | Collaborators |
 |---------------|
@@ -50,22 +50,24 @@ QRGalleryItem|
 ### QRGalleryItem
 | Responsibilities |
 |------------------|
-| ??? |
+| Represents a QR code gallery item on a user’s profile
+Users can interact with it by leaving comments |
 
 | Collaborators |
 |---------------|
-| ??? |
+| User (shows up on profile)
+QRCode (it’s a wrapper for QR code with more stuff) |
 
 ## Scan
 
 ### QRScanner
 | Responsibilities |
 |------------------|
-| ??? |
+| Accesses user’s camera/photos and scans QR codes |
 
 | Collaborators |
 |---------------|
-| ??? |
+| QRCode (creates them) |
 
 ## QR Map
 
