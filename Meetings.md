@@ -15,8 +15,6 @@
 **Questions**
 1. For the leaderboard, does it score users off of their cumulative score or their best individual QR code they've scanned?
 
-_None_
-
 -----
 
 # Meeting 1 - Feb 8th
