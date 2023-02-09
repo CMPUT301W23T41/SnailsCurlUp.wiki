@@ -27,11 +27,16 @@
 ### UserProfile
 | Responsibilities |
 |------------------|
-| ??? |
+| Represents the user as they appear to others
+Contains the gallery of all QR codes displayed on profile
+Maintains all of the interactions with other users
+ |
 
 | Collaborators |
 |---------------|
-| ??? |
+| User
+QRGalleryItem
+ |
 
 ## Search
 
@@ -80,8 +85,8 @@
 ### Leaderboard
 | Responsibilities |
 |------------------|
-| ??? |
+| Display game-wide high scores of all players. |
 
 | Collaborators |
 |---------------|
-| ??? |
+| User (displays a list of them) |
