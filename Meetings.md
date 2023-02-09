@@ -13,6 +13,7 @@
 - Worked on UI Mockup in Figma
 
 **Questions**
+1. For the leaderboard, does it score users off of their cumulative score or their best individual QR code they've scanned?
 
 _None_
 
