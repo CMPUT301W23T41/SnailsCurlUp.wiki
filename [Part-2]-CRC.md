@@ -72,11 +72,11 @@ QRGalleryItem|
 ### QRMap
 | Responsibilities |
 |------------------|
-| ??? |
+| Display the location of the QRCodes that are available |
 
 | Collaborators |
 |---------------|
-| ??? |
+| QRCode (need description of each QRCode shown on the map) |
 
 ## Leaderboard
 
