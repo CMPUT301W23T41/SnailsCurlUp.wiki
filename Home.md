@@ -6,7 +6,7 @@ This wiki page is for documentation related to the "SnailsCurlUp" project.
 
 | Name            | CCID     | GitHub Username |
 |-----------------|----------|-----------------|
-| Ayann ???       | ?????    | AyanB123        |
+| Ayan Babwany    | babwany  | AyanB123        |
 | Gordon Gu       | hgu    | GordonGu1900    |
 | Lawrence Chen   | yuwen2    | lawrence080     |
 | Maher ???       | ?????    | MAl-l3R         |
