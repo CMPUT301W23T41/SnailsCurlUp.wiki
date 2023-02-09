@@ -18,11 +18,11 @@
 ### QRCode
 | Responsibilities |
 |------------------|
-| ??? |
+| Stores information about the physical QR code scanned (its hash, its score, etc.) |
 
 | Collaborators |
 |---------------|
-| ??? |
+| QRScanner (is created by it) |
 
 ### UserProfile
 | Responsibilities |
