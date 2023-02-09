@@ -15,16 +15,73 @@
 | Leaderboard |
 | QRScanner |
 
+### QRCode
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
+
+### UserProfile
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
+
 ## Search
 
-...
+### SearchBar
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
+
+### QRGalleryItem
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
 
 ## Scan
 
-...
+### QRScanner
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
 
 ## QR Map
 
-...
+### QRMap
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
 
 ## Leaderboard
+
+### Leaderboard
+| Responsibilities |
+|------------------|
+| ??? |
+
+| Collaborators |
+|---------------|
+| ??? |
