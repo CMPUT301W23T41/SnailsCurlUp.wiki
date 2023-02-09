@@ -21,3 +21,19 @@ We also categorize user stories by risk as well. This is an indication of how li
 | LOW    | Low Risk    | Task poses no serious risk to project. Uses familiar concepts and doesn't introduce anything novel.       |
 | MID    | Medium Risk | Task poses a moderate risk to project. May involve a third-party library or novel technology.             |
 | HIGH   | High Risk   | Task poses a serious risk to project. Introduces many new concepts that introduce lots of room for error. |
+
+-----
+
+# User Stories
+The following is a list of partial user stories given to us in the project requirements. The story points and risk assessments are included with each story.
+
+## Player
+| Story ID    | Description                                            | Story Points  | Risk Level |
+|-------------|--------------------------------------------------------|---------------|------------|
+| US 01.01.01 | As a player, I want to add new QR codes to my account. | XS (1 Point)  | LOW        |
+| US 01.02.01 | As a player, I want to see what QR codes I have added to my account. | XS (1 Point) | LOW |
+| US 01.03.01 | As a player, I want to remove QR codes from my account. | XS (1 Point) | LOW |
+| US 01.04.01 | As a player, I want to see my highest and lowest scoring QR codes. | S (2 Points) | LOW |
+| US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned. | XS (1 Point) | LOW |
+| US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned. | XS (1 Point) | LOW |
+| US 01.07.01 | As a player, I want to see other player’s profiles | XL (8 Points) | MED |
