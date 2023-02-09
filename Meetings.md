@@ -1,4 +1,6 @@
 # Meeting 1 - Feb 8th
+**Approximate Duration:** 2 Hours
+
 **Attendees**
 - [x] Ayann    (AyanB123)
 - [x] Gordon   (GordonGu1900)
@@ -20,6 +22,8 @@ _None_
 -----
 
 # Meeting (#?) - (Date)
+**Approximate Duration**: ?? Hours
+
 **Attendees**
 - [ ] Ayann    (AyanB123)
 - [ ] Gordon   (GordonGu1900)
