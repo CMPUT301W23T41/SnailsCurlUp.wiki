@@ -1,6 +1,6 @@
 # UI Mockup
 
-![uimockup_301](https://user-images.githubusercontent.com/56177399/217961713-a92db6bf-28c9-42b7-a56e-fb51e19238b3.png)
+<img width="608" alt="Screenshot 2023-02-09 at 4 42 46 PM" src="https://user-images.githubusercontent.com/75026828/217963790-4138a06f-2021-4b5d-a39e-8fc99596948c.png">
 
 # Storyboard
 
