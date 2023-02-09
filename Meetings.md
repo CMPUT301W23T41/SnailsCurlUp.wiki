@@ -11,6 +11,10 @@
 - Came up with a story point and risk level
 - Set up a GitHub project to track requirements, converted analysis document into repo issues
 - Discussed strategies for the storyboard of the project
+## Questions
+_None_
+
+-----
 
 # Meeting (#?) - (Date)
 ## Attendees
@@ -24,3 +28,7 @@
 - Notes 1
 - Notes 2
 - Notes 3
+## Questions
+1. Question 1
+2. Question 2
+3. Question 3
