@@ -37,3 +37,13 @@ The following is a list of partial user stories given to us in the project requi
 | US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned. | XS (1 Point) | LOW |
 | US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned. | XS (1 Point) | LOW |
 | US 01.07.01 | As a player, I want to see other player’s profiles | XL (8 Points) | MED |
+
+## Game QR Codes
+| Story ID | Description | Story Points | Risk Level |
+|----------|-------------|--------------|------------|
+| US 02.01.01 | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. | M (3 Points) | MED |
+| US 02.02.01 | As a player, I want to be able to comment on QR codes. | XS (1 Point) | LOW |
+| US 02.03.01 | As a player, I want to be able to browse QR codes that other players have scanned. | L (5 Points) | MED |
+| US 02.04.01 | As a player, I want to see that other players have scanned the same QR code. | M (3 Points) | LOW |
+| **US 02.05.01** | **As a player, I want QR codes to have a unique human readable name.** | M (3 Points) | LOW |
+| **US 02.06.01** | **As a player, I want to see a visual representation of a QR code relatively unique to that QR code.** | M (3 Points) | LOW |
