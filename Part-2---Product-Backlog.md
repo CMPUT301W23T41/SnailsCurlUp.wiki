@@ -1,0 +1,23 @@
+# Product Backlog
+
+This page includes tables documenting the "story points" and "risk level" of each user story, as decided on by the group. These values are subject to change at any point in the future as more information is uncovered about each task and its implementation.
+
+Our scoring system for the story points works as follows: each user story is classified into one of five categories describing the size and complexity of the problem. Each size also has a numeric value associated with it, which can be thought of as the "weight" of the task. The goal is to try and approximate the workload numerically so that we can distribute tasks based on weight to the different team members and have a quantifiable way to help redistribute work to ensure every team member is contributing equally. The numeric values of the story points are loosely based off of the Fibonacci sequence in an attempt to more naturally describe the relative weight of tasks.
+
+The five different sizes we use are:
+
+| Symbol | Name        | Story Points   |
+|--------|-------------|----------------|
+| XS     | Extra Small | 1 Story Point  |
+| S      | Small       | 2 Story Points |
+| M      | Medium      | 3 Story Points |
+| L      | Large       | 5 Story Points |
+| XL     | Extra Large | 8 Story Points |
+
+We also categorize user stories by risk as well. This is an indication of how likely it is that a feature can be implemented, and is based off of how many new concepts are introduced to the codebase, whether or not third-parties are involved (third-party libraries, third-party computer systems), etc. Risk is measured by the following system:
+
+| Symbol | Name        | Meaning                                                                                                   |
+|--------|-------------|-----------------------------------------------------------------------------------------------------------|
+| LOW    | Low Risk    | Task poses no serious risk to project. Uses familiar concepts and doesn't introduce anything novel.       |
+| MID    | Medium Risk | Task poses a moderate risk to project. May involve a third-party library or novel technology.             |
+| HIGH   | High Risk   | Task poses a serious risk to project. Introduces many new concepts that introduce lots of room for error. |
