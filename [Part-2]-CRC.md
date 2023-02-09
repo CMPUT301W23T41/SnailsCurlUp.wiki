@@ -29,14 +29,12 @@
 |------------------|
 | Represents the user as they appear to others
 Contains the gallery of all QR codes displayed on profile
-Maintains all of the interactions with other users
- |
+Maintains all of the interactions with other users|
 
 | Collaborators |
 |---------------|
 | User
-QRGalleryItem
- |
+QRGalleryItem|
 
 ## Search
 
