@@ -6,7 +6,7 @@
 - [x] Gordon   (GordonGu1900)
 - [ ] Lawrence (lawrence080)
 - [x] Maher    (MAl-l3R)
-- [ ] Richard  (JKHellNo)
+- [x] Richard  (JKHellNo)
 - [x] Zachary  (Zgell)
 
 **Meeting Summary**
