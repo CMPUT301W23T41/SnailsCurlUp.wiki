@@ -1,3 +1,23 @@
+# Meeting 2 - Feb 9th
+**Approximate Duration:** 3 Hours
+
+**Attendees**
+- [ ] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [ ] Lawrence (lawrence080)
+- [x] Maher    (MAl-l3R)
+- [ ] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Worked on UI Mockup in Figma
+
+**Questions**
+
+_None_
+
+-----
+
 # Meeting 1 - Feb 8th
 **Approximate Duration:** 2 Hours
 
