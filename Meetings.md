@@ -1,3 +1,17 @@
+# Meeting 1 - Feb 8th
+## Attendees
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [x] Lawrence (lawrence080)
+- [ ] Maher    (MAl-l3R)
+- [ ] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+## Meeting Summary
+- Created an analysis document where we collaborated on the story point weight and risk level of each of the CMPUT 301 project requirements.
+- Came up with a story point and risk level
+- Set up a GitHub project to track requirements, converted analysis document into repo issues
+- Discussed strategies for the storyboard of the project
+
 # Meeting (#?) - (Date)
 ## Attendees
 - [ ] Ayann    (AyanB123)
