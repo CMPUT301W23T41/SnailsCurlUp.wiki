@@ -6,7 +6,7 @@
 | Responsibilities |
 |------------------|
 | Stores information that uniquely identifies a user (ie. Device ID, username) |
-| Can be displayed in the leaderboard showing username, rank, and high score | 
+| Can be displayed in the leaderboard showing username, rank, and high score and low score | 
 
 | Collaborators |
 |---------------|
