@@ -23,6 +23,7 @@
 | Collaborators |
 |---------------|
 | QRScanner (is created by it) |
+| User|
 
 ### UserProfile
 | Responsibilities |
