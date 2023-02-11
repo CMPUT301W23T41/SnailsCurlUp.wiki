@@ -91,13 +91,24 @@ QRCode (it’s a wrapper for QR code with more stuff) |
 |---------------|
 | QRCode (need description of each QRCode shown on the map) |
 
-## Leaderboard
+## User Leaderboard
 
-### Leaderboard
+### User Leaderboard
 | Responsibilities |
 |------------------|
-| Display game-wide high scores of all players. |
+| Display users with the highest cumulative scores |
 
 | Collaborators |
 |---------------|
-| User (displays a list of them) |
+| User (list of users) |
+
+## QR Leaderboard
+
+### QR Leaderboard
+| Responsibilities |
+|------------------|
+| Display the QRCode with the highest scores |
+
+| Collaborators |
+|---------------|
+| QR (list of QR) |
