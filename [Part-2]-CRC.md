@@ -46,7 +46,7 @@ QRGalleryItem|
 
 | Collaborators |
 |---------------|
-| ??? |
+| User(inputs) |
 
 ### QRGalleryItem
 | Responsibilities |
