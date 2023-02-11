@@ -58,6 +58,16 @@ Users can interact with it by leaving comments |
 | User (shows up on profile)
 QRCode (it’s a wrapper for QR code with more stuff) |
 
+### Comment
+| Responsibilities |
+|------------------|
+| Represents an interaction between a user and a specific QRCode |
+
+| Collaborators |
+|---------------|
+| QRGalleryItem |
+| UserProfile |
+
 ## Scan
 
 ### QRScanner
