@@ -31,24 +31,18 @@ Maintains all of the interactions with other users||
 ## Search
 
 ### SearchBar
-| Responsibilities |
-|------------------|
-| Holds a user-entered query for searching for usernames |
+| Responsibilities |Collaborators |
+|------------------|---------------|
+| Holds a user-entered query for searching for usernames | User(inputs) |
 
-| Collaborators |
-|---------------|
-| User(inputs) |
+
 
 ### QRGalleryItem
-| Responsibilities |
-|------------------|
-| Represents a QR code gallery item on a user’s profile
-Users can interact with it by leaving comments |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represents a QR code gallery item on a user’s profile|  User (shows up on profile)|
+Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR code with more stuff) |
 
-| Collaborators |
-|---------------|
-| User (shows up on profile)
-QRCode (it’s a wrapper for QR code with more stuff) |
 
 ### Comment
 | Responsibilities |
