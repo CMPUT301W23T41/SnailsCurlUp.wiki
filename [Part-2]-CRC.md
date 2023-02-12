@@ -10,17 +10,12 @@
 | | Leaderboard |
 | | QRScanner |
 
-| Collaborators |
-|---------------|
-| UserProfile |
-| QRCode |
-| Leaderboard |
-| QRScanner |
 
 ### QRCode
-| Responsibilities |
-|------------------|
-| Stores information about the physical QR code scanned (its hash, its score, etc.) |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Stores information about the physical QR code scanned (its hash, its score, etc.) | QRScanner (is created by it) |
+| | User|
 
 | Collaborators |
 |---------------|
