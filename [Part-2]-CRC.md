@@ -17,17 +17,14 @@
 | Stores information about the physical QR code scanned (its hash, its score, etc.) | QRScanner (is created by it) |
 | | User|
 
-| Collaborators |
-|---------------|
-| QRScanner (is created by it) |
-| User|
 
 ### UserProfile
-| Responsibilities |
-|------------------|
+| Responsibilities | Collaborators |
+|------------------|---------------|
 | Represents the user as they appear to others
 Contains the gallery of all QR codes displayed on profile
-Maintains all of the interactions with other users|
+Maintains all of the interactions with other users| User|
+| | QRGalleryItem|
 
 | Collaborators |
 |---------------|
