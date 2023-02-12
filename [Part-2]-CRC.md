@@ -21,15 +21,12 @@
 ### UserProfile
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Represents the user as they appear to others
-Contains the gallery of all QR codes displayed on profile
-Maintains all of the interactions with other users| User|
-| | QRGalleryItem|
+| Represents the user as they appear to others| QRGalleryItem|
+Contains the gallery of all QR codes displayed on profile | User|
+Maintains all of the interactions with other users||
 
-| Collaborators |
-|---------------|
-| User
-QRGalleryItem|
+
+
 
 ## Search
 
