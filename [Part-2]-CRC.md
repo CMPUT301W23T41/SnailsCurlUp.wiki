@@ -3,10 +3,10 @@
 ## Profile
 
 ### User
-| Responsibilities |
-|------------------|
-| Stores information that uniquely identifies a user (ie. Device ID, username) |
-| Can be displayed in the leaderboard showing username, rank, and high score and low score | 
+| Responsibilities | Collaborators|
+|------------------|-----------------------------------------------------------|
+| Stores information that uniquely identifies a user (ie. Device ID, username) |UserProfile
+| Can be displayed in the leaderboard showing username, rank, and high score and low score | QRCode
 
 | Collaborators |
 |---------------|
