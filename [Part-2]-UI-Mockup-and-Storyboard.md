@@ -4,4 +4,5 @@
 
 # Storyboard
 
-<img width="5981" alt="Part2Storyboard" src="https://user-images.githubusercontent.com/56177399/218288017-ae5b5b9f-f528-46a8-bb91-440b67ebb910.png">
+
+<img width="5462" alt="CMPUT 301 Storyboard - Part 2" src="https://user-images.githubusercontent.com/75026828/218288270-27646120-9ec9-4a87-9da3-a02601fcaf23.png">
