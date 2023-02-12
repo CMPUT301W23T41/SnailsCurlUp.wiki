@@ -45,55 +45,39 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 
 
 ### Comment
-| Responsibilities |
-|------------------|
-| Represents an interaction between a user and a specific QRCode |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represents an interaction between a user and a specific QRCode | QRGalleryItem |
+| | UserProfile |
 
-| Collaborators |
-|---------------|
-| QRGalleryItem |
-| UserProfile |
 
 ## Scan
 
 ### QRScanner
-| Responsibilities |
-|------------------|
-| Accesses user’s camera/photos and scans QR codes |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Accesses user’s camera/photos and scans QR codes | QRCode (creates them) |
 
-| Collaborators |
-|---------------|
-| QRCode (creates them) |
 
 ## QR Map
 
 ### QRMap
-| Responsibilities |
-|------------------|
-| Display the location of the QRCodes that are available |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display the location of the QRCodes that are available | QRCode (need description of each QRCode shown on the map) |
 
-| Collaborators |
-|---------------|
-| QRCode (need description of each QRCode shown on the map) |
 
 ## User Leaderboard
 
 ### User Leaderboard
-| Responsibilities |
-|------------------|
-| Display users with the highest cumulative scores |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display users with the highest cumulative scores | User (list of users) |
 
-| Collaborators |
-|---------------|
-| User (list of users) |
 
 ## QR Leaderboard
 
 ### QR Leaderboard
-| Responsibilities |
-|------------------|
-| Display the QRCode with the highest scores |
-
-| Collaborators |
-|---------------|
-| QR (list of QR) |
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display the QRCode with the highest scores | QR (list of QR) |
