@@ -1,7 +1,7 @@
 # UI Mockup
 
-<img width="608" alt="Screenshot 2023-02-09 at 4 42 46 PM" src="https://user-images.githubusercontent.com/75026828/217963790-4138a06f-2021-4b5d-a39e-8fc99596948c.png">
+![Part2UIMockup](https://user-images.githubusercontent.com/56177399/218287973-a3b0021c-4b7f-4759-a7e3-efc194a52316.png)
 
 # Storyboard
 
-(Coming Soon)
+<img width="5981" alt="Part2Storyboard" src="https://user-images.githubusercontent.com/56177399/218288017-ae5b5b9f-f528-46a8-bb91-440b67ebb910.png">
