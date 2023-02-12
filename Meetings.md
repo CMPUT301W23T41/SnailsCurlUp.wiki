@@ -1,3 +1,23 @@
+
+# Meeting 3 - Feb 11th
+**Approximate Duration:** 3 Hours
+
+**Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [x] Lawrence (lawrence080)
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Worked on UI Mockup in Figma
+- design CRC card
+
+**Questions**
+
+
+-----
 # Meeting 2 - Feb 9th
 **Approximate Duration:** 3 Hours
 
