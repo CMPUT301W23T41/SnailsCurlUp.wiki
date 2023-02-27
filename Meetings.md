@@ -1,3 +1,24 @@
+# Meeting 4 - Feb 16th (w/ TA)
+**Approximate Duration:** 1.5 Hours
+
+**Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [x] Lawrence (lawrence080)
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Updated the TA on all progress related to Project Part 2
+- Got feedback on our work
+  - Interface/storyboard looks good
+  - Need to add some more stuff to our CRC cards. We have mostly model classes in the cards but no controllers/views.
+
+**Questions**
+*None*
+
+---
 
 # Meeting 3 - Feb 11th
 **Approximate Duration:** 3 Hours
@@ -15,10 +36,10 @@
 - design CRC card
 
 **Questions**
-
+*None*
 
 -----
-# Meeting 2 - Feb 9th
+# Meeting 2 - Feb 9th (w/ TA)
 **Approximate Duration:** 3 Hours
 
 **Attendees**
