@@ -97,24 +97,26 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the Apptitle | Login Page |
-| Display buttons for User to Create Account or Log in| CreateAccountPage |
-| Navigate to LoginPage or CreateAccount Page based on pressing of Create Account or Log in button| LoginPage |
+| Display buttons for to Create Account or Log in| CreateAccountPage |
+| Navigate to  LoginPage or CreateAccount Page based on pressing of Create Account or Log in button|  |
 
 
 ### CreateAccountPage
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the Apptitle | ProfilePicutre |
-| Display buttons for User to Create Account or Log in| Login Page |
-| Display buttons for User to Create Account or Log in| |
+| Show ProfilePicture of User| ProfilePicture |
+| Display Field for new Username, Email, Phonenumber  | User |
+| Display Button to Create Account| MyProfilePage |
+| Navigate to User MyProfilePage on the press of Create Account button|| 
 
 ### LoginPage
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the Apptitle |  |
 | Upload and Show ProfilePicture of User| ProfilePicture |
-| Display Input Text for User to enter their Username| User|
+| Display Field for User to enter their Username| User|
 | Display button for User to Login into their Account| MyProfilePage|
-| Navigate to MyProfile page on click of Login button | User|
+| Navigate to User MyProfile page on click of Login button | |
 
 ## Profile-Pages
+
