@@ -11,7 +11,7 @@
 | | QRScanner |
 
 
-### QRCode
+### QRCodeUniqueCard
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Stores information about the physical QR code scanned (its hash, its score, etc.) | QRScanner (is created by it) |
@@ -21,18 +21,13 @@
 ### ProfilePicture
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display a User chosen Profile Photo | |
+| Represents Profile Picture of User |CreateAccountPage|
+|Can be displayed and/or modified as in CreateAccountPage, LoginPage, MyProfilePage, ... |LoginPage|
 |Stores photo of ProfilePicture | User|
-|handles uploading,changing,deleting the photo stored as ProfilePhoto||
+|handles uploading,changing,deleting the photo stored as ProfilePicture |MyProfilePage|
 
 
 
-### ProfilePicture
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Represents the user as they appear to others| QRGalleryItem|
-Contains the gallery of all QR codes displayed on profile | User|
-Maintains all of the interactions with other users||
 
 
 
@@ -49,6 +44,14 @@ Maintains all of the interactions with other users||
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represents a QR code gallery item on a user’s profile|  User (shows up on profile)|
+Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR code with more stuff) |
+
+
+***** Proposed modifacation to  QRGalleryItem ************
+QRGalleryCardVIewItem
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represents a Visual QR code gallery item on a user’s profile|  User (shows up on profile)|
 Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR code with more stuff) |
 
 
@@ -105,18 +108,51 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Show ProfilePicture of User| ProfilePicture |
-| Display Field for new Username, Email, Phonenumber  | User |
+| Display and accept Input for Username, Email, Phonenumber Fields | User |
 | Display Button to Create Account| MyProfilePage |
 | Navigate to User MyProfilePage on the press of Create Account button|| 
 
 ### LoginPage
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Display the Apptitle |ProfilePicture  |
+| Upload and Displays ProfilePicture of User| User |
+| Display and accept Input for Username Field for User to enter their Username|MyProfilePage |
+| Display button for User to Login into their Account| |
+| Navigate to User MyProfile page on click of Login button | |
+
+
+
+## Profile-Pages
+### MyProfilePage
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Upload and Show ProfilePicture of User| User |
+| Show Username, Total Score, and Number of Qr Codes Scanned of a User | User |
 | Display the Apptitle |  |
 | Upload and Show ProfilePicture of User| ProfilePicture |
 | Display Field for User to enter their Username| User|
 | Display button for User to Login into their Account| MyProfilePage|
-| Navigate to User MyProfile page on click of Login button | |
+| Navigate to  USer MyProfile page on click of Login button | |
 
-## Profile-Pages
+### MyProfilePage
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Upload and Show ProfilePicture of User| User |
+| Show Username, Total Score, and Number of Qr Codes Scanned of a User | User |
+| Display the Apptitle |  |
+| Upload and Show ProfilePicture of User| ProfilePicture |
+| Display Field for User to enter their Username| User|
+| Display button for User to Login into their Account| MyProfilePage|
+| Navigate to  USer MyProfile page on click of Login button | |
 
+### QRCodeUniqueVisual
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Upload and Show ProfilePicture of User| User |
+| Show Username, Total Score, and Number of Qr Codes Scanned of a User | User |
+| Display the Apptitle |  |
+| Upload and Show ProfilePicture of User| ProfilePicture |
+| Display Field for User to enter their Username| User|
+| Display button for User to Login into their Account| MyProfilePage|
+| Navigate to  USer MyProfile page on click of Login button | |
