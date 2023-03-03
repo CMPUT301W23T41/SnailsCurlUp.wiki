@@ -1,3 +1,24 @@
+# Meeting 5 - Mar 2nd 
+**Approximate Duration:** 2.5 Hours
+
+**Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [x] Lawrence (lawrence080)
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- setting up the project repo 
+- updating the CRC card
+- starting UML diagram base on CRC card 
+
+**Questions**
+*None*
+
+---
+
 # Meeting 4 - Feb 16th (w/ TA)
 **Approximate Duration:** 1.5 Hours
 
