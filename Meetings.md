@@ -23,6 +23,10 @@
 **Questions**
 *None*
 
+**TA Notes**
+- Goal for Part 3: Have 50% of user stories completed
+- Should try to set aside the last 2-3 days before the deadline for merge conflicts
+
 ---
 
 # Meeting 4 - Feb 16th (w/ TA)
