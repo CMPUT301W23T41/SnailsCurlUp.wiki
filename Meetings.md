@@ -10,9 +10,15 @@
 - [x] Zachary  (Zgell)
 
 **Meeting Summary**
-- setting up the project repo 
-- updating the CRC card
-- starting UML diagram base on CRC card 
+- Set up the repository with a proper Android Studio project
+- Updated .gitignore file to include some extra stuff that Android Studio does not generate automatically
+- Working on custom navbar for better navigation
+- Worked on updating the CRC cards to fulfill TA feedback from Part 2
+- Starting UML diagram based on CRC cards 
+
+**Things Done Since Last Meeting**
+- Broke up large stories into subtasks for better task management
+- Planned out how to start project
 
 **Questions**
 *None*
