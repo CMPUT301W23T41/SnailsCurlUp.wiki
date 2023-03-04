@@ -15,7 +15,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Stores information about the physical QR code scanned (its hash, its score, etc.) | QRScanner (is created by it) |
-| | User|
+| Has Visual QR code representation as gallery item on multiple pages| User|
+| When card pressed on in gallery will open QRGalleryItem of QR code | QRGalleryItem|
 
 
 ### ProfilePicture
