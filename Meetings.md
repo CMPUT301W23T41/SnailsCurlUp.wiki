@@ -4,7 +4,7 @@
 **Attendees**
 - [x] Ayann    (AyanB123)
 - [x] Gordon   (GordonGu1900)
-- [ ] Lawrence (lawrence080)
+- [x] Lawrence (lawrence080)
 - [x] Maher    (MAl-l3R)
 - [x] Richard  (JKHellNo)
 - [x] Zachary  (Zgell)
