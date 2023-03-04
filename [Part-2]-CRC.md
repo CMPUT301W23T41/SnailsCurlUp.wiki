@@ -150,9 +150,9 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Upload and Show ProfilePicture of User| User |
-| Show Username, Total Score, and Number of Qr Codes Scanned of a User | User |
-| Display the Apptitle |  |
-| Upload and Show ProfilePicture of User| ProfilePicture |
+| Show Username, Total Score, and Number of Qr Codes Scanned of a User | MyProfilePage |
+| Display the Apptitle | ProfilePicture |
+| Upload and Show ProfilePicture of User|  |
 | Display Field for User to enter their Username| User|
-| Display button for User to Login into their Account| MyProfilePage|
+| Display button for User to Login into their Account| |
 | Navigate to  USer MyProfile page on click of Login button | |
