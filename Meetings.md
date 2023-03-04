@@ -1,4 +1,26 @@
-# Meeting 5 - Mar 2nd 
+# Meeting 6 - Mar 4th
+**Approximate Duration:** ?? Hours
+
+**Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [ ] Lawrence (lawrence080)
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Investigated a minor bug fix related to camera permissions and activity lifecycles for the scanner page
+- Researched map elements for Android Studio, nothing conclusive yet though
+- Looking into refactoring some of the additions for navbar and scanning
+- Progress made on UML/CRC
+
+**Things Done Since Last Meeting**
+- Made significant progress on the Scan page: got camera functionality working, got QR scanning working, created placeholders for QR naming and images, geolocation, etc.
+
+---
+
+# Meeting 5 - Mar 2nd (w/ TA)
 **Approximate Duration:** 2.5 Hours
 
 **Attendees**
