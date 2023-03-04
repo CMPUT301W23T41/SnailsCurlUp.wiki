@@ -135,17 +135,6 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 | Display button for User to Login into their Account| MyProfilePage|
 | Navigate to  USer MyProfile page on click of Login button | |
 
-### MyProfilePage
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Upload and Show ProfilePicture of User| User |
-| Show Username, Total Score, and Number of Qr Codes Scanned of a User | User |
-| Display the Apptitle |  |
-| Upload and Show ProfilePicture of User| ProfilePicture |
-| Display Field for User to enter their Username| User|
-| Display button for User to Login into their Account| MyProfilePage|
-| Navigate to  USer MyProfile page on click of Login button | |
-
 ### QRCodeUniqueVisual
 | Responsibilities | Collaborators |
 |------------------|---------------|
