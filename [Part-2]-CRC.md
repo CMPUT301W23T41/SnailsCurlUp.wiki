@@ -80,7 +80,7 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 
 ## User Leaderboard
 
-### User Leaderboard
+### UserLeaderboard
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display users with the highest cumulative scores | User (list of users) |
@@ -88,7 +88,7 @@ Users can interact with it by leaving comments |QRCode (it’s a wrapper for QR 
 
 ## QR Leaderboard
 
-### QR Leaderboard
+### QRLeaderboard
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the QRCode with the highest scores | QR (list of QR) |
