@@ -1,5 +1,5 @@
 # Meeting 6 - Mar 4th
-**Approximate Duration:** ?? Hours
+**Approximate Duration:** 2.5 Hours
 
 **Attendees**
 - [x] Ayann    (AyanB123)
