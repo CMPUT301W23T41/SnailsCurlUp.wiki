@@ -1,3 +1,38 @@
+# Meeting 8 - Mar 11th
+**Approximate Duration:** ? Hours
+
+**Attendees**
+- [ ] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900) [REMOTE]
+- [x] Lawrence (lawrence080)  
+- [ ] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)     [REMOTE]
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- ???
+
+---
+
+# Meeting 7 - Mar 9th
+**Approximate Duration:** 3 Hours
+
+**Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [x] Lawrence (lawrence080)
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Got a basic map working that uses Google Maps API
+
+**Things Done Since Last Meeting**
+- More progress made on the scan page: got geolocation/photos working
+
+---
+
 # Meeting 6 - Mar 4th
 **Approximate Duration:** 2.5 Hours
 
