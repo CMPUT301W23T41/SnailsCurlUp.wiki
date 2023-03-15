@@ -1,5 +1,21 @@
+# Meeting 9 - Mar 12th
+**Approximate Duration:** 8 Hours
+
+** Attendees**
+- [x] Ayann    (AyanB123)     [REMOTE]
+- [x] Gordon   (GordonGu1900) [REMOTE]
+- [ ] Lawrence (lawrence080)  
+- [ ] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)     [REMOTE]
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Worked on unit and intent tests
+- Worked on user profile features
+- Worked on updating user story backlog
+
 # Meeting 8 - Mar 11th
-**Approximate Duration:** ? Hours
+**Approximate Duration:** 9 Hours
 
 **Attendees**
 - [ ] Ayann    (AyanB123)
@@ -10,7 +26,10 @@
 - [x] Zachary  (Zgell)
 
 **Meeting Summary**
-- ???
+- Worked on map component
+- Worked on database integration
+- Worked on user profile features
+- Worked on user search feature
 
 ---
 
