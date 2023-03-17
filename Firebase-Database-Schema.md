@@ -1,5 +1,14 @@
 This page documents the way that our database is structured. This is to be used by anyone developing features that involve the database in some way so that your database requests are aligned with what's expected.
 
+The reason that the database is split up in this way is because of the different searches necessary across the application. Some of the searches include:
+- Searching for Users by username
+- Searching for all QR codes owned by a certain User
+- Searching for all Users that have scanned a certain AbstractQR
+- Searching for all locations of all QR codes (ie. all MapMarkers)
+- Searching for whether or not a certain type of QR code has ever been recorded (ie. AbstractQR)
+
+The following schema is intended to balance all of these searches by making sure that no multi-level searches (ie. no subcollections) are necessary to search.
+
 # Collections
 
 ## Users
