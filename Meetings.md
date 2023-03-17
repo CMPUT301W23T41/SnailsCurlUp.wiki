@@ -13,7 +13,10 @@
 - Did a demo of our progress for Part 3 and got feedback from TA
 - Discussed our plans and timeline for Part 4 deadline
 - Need to update the documentation for how to set up the project, TA cannot run our app (which is bad)
+- Reviewed what went well about Part 3 (particularly the fact we've completed all of the most challenging features) as well as what didn't go so well (the pre-deadline crunch in the days prior)
 - Discussed some ideas about how to standardize our database schema which is all over the place
+- Investigated the possibility of using a Java linter to improve code quality and uniformity
+- Looking into weekly task schedules to improve productivity and avoid last-minute crunch
 
 The final schema we've decided on looks like this:
 - Collections:
