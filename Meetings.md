@@ -28,8 +28,13 @@ The final schema we've decided on looks like this:
     - Timestamp (of when recorded)
     - Photo of where it was captured
     - Reference to map marker it was found at (if geolocation was recorded)
+    - **Collection:** Comments
+      - User who wrote the comment
+      - Timestamp
+      - Contents of comment
   - MapMarkers   (represents a geographical marker that represents a real-world QR code that can be scanned)
     - Reference to AbstractQR representing the type
+    - *Possibly some fields (name/score) related to the QR code?? (otherwise it just computes it from the AbstractQR reference)*
     - A geolocation of where the map marker actually is
   - AbstractQRs  (represents a type of QR code that can be scanned (ie. all instances of one species of QR code)).
     - Data (the hash from which the name and value can be calculated)
