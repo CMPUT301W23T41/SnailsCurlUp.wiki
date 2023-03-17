@@ -1,3 +1,47 @@
+# Meeting 10 - Mar 16th (Part 3 Demo)
+**Approximate Duration:** 2 Hours
+
+** Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [x] Lawrence (lawrence080)  
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary**
+- Did a demo of our progress for Part 3 and got feedback from TA
+- Discussed our plans and timeline for Part 4 deadline
+- Need to update the documentation for how to set up the project, TA cannot run our app (which is bad)
+- Discussed some ideas about how to standardize our database schema which is all over the place
+
+The final schema we've decided on looks like this:
+- Collections:
+  - Users        (represents an account for the application)
+    - Username
+    - Email
+    - Phone Number
+    - Collection of references to QRInstances owned by user
+  - QRInstances  (represents a specific instance of a QR code that belongs to a user)
+    - Data (or alternatively a reference to the relevant AbstractQR)
+    - Owner
+    - Timestamp (of when recorded)
+    - Photo of where it was captured
+    - Reference to map marker it was found at (if geolocation was recorded)
+  - MapMarkers   (represents a geographical marker that represents a real-world QR code that can be scanned)
+    - Reference to AbstractQR representing the type
+    - A geolocation of where the map marker actually is
+  - AbstractQRs  (represents a type of QR code that can be scanned (ie. all instances of one species of QR code)).
+    - Data (the hash from which the name and value can be calculated)
+    - First user to capture the QR code
+
+We structured the schema in this way because of the requirements for searching for things in the database. We tried to avoid using subcollections in documents because it complicates the search process and makes it slower overall as more database items need to be iterated over. We need to be able to search by user (for the search tab), search by unique geolocations (hence the MapMarkers collection), search for QR codes owned by a specific user (can query the QRInstances collection) as well as the ability to check if a QR code of a certain type has been created before (hence the AbstractQRs collection).
+
+**Questions**
+- How does the photo that the user takes of a QR code play into things? Originally we were under the impression that you cannot store ANY photos in the database due to one of the user stories, but we're not sure how we could share photos of QR codes between people.
+
+---
+
 # Meeting 9 - Mar 12th
 **Approximate Duration:** 8 Hours
 
@@ -13,6 +57,8 @@
 - Worked on unit and intent tests
 - Worked on user profile features
 - Worked on updating user story backlog
+
+---
 
 # Meeting 8 - Mar 11th
 **Approximate Duration:** 9 Hours
