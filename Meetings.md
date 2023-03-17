@@ -40,6 +40,13 @@ We structured the schema in this way because of the requirements for searching f
 **Questions**
 - How does the photo that the user takes of a QR code play into things? Originally we were under the impression that you cannot store ANY photos in the database due to one of the user stories, but we're not sure how we could share photos of QR codes between people.
 
+**Next Steps**
+- Maher is going to work on cleaning up the UI and fixing some bugs with the user profile stuff
+- Ayan is working on the edit profile page as well as some structural changes to how we represent QR codes and also saved instance data (the ability to cache information locally to avoid logging in each time and otherwise)
+- Gordon and Richard are going to work on leaderboard stuff
+- Zach will work on updating the map with some features related to the new database schema
+- Lawrence will continue working on search functionality
+
 ---
 
 # Meeting 9 - Mar 12th
