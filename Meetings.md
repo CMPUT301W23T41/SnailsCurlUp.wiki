@@ -1,3 +1,29 @@
+# Meeting 11 - Mar 23rd (/w TA)
+**Approximate Duration:** 2 Hours
+
+** Attendees**
+- [x] Ayann    (AyanB123)
+- [x] Gordon   (GordonGu1900)
+- [ ] Lawrence (lawrence080)  
+- [x] Maher    (MAl-l3R)
+- [x] Richard  (JKHellNo)
+- [x] Zachary  (Zgell)
+
+**Meeting Summary:**
+- Maher's PR for user profile/login changes got merged in
+- Some progress was made on refactoring the codebase
+- Fixed the generation of Javadocs
+- Leaderboard stuff might be finished now(?)
+
+**Questions:**
+- Does the TA need to be able to generate Javadocs to get marks for that part of the project?
+  - **Answer:** No
+
+**Next Steps:**
+- Get leaderboard features merged in
+- Meet soon so we can hammer out remaining features: Ayan's work on the user profile, get the "view user profile" stuff, work on the ability to get more info about QR codes from map (and merge in map changes), etc.
+---
+
 # Meeting 10 - Mar 16th (Part 3 Demo)
 **Approximate Duration:** 2 Hours
 
