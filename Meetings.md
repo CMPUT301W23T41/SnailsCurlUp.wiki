@@ -14,6 +14,8 @@
 - Some progress was made on refactoring the codebase
 - Fixed the generation of Javadocs
 - Leaderboard stuff might be finished now(?)
+- For the Part 4 demo, we should put together some slides/a video to demonstrate app functionality in the event that something fails during the demo. This won't be necessary to use if everything works as expected.
+- Demos are about 4 minutes long, so make sure that we only show off the important stuff
 
 **Questions:**
 - Does the TA need to be able to generate Javadocs to get marks for that part of the project?
