@@ -28,7 +28,7 @@ Represents a singular QR code that a specific user has scanned. For example, if 
 
 __Fields:__
 - `data` (the hash of the QR code scanned)
-- `owner` (reference to User)
+- `owner` (the username of the owner / reference to the User that owns it)
 - `timestamp` (when the QR code was recorded)
 - `photo` (the photo of where the QR code was captured)
 - `location` (a reference to the MapMarker where the QR code was captured)
